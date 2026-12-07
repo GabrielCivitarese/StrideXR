@@ -9,14 +9,17 @@
 - **Customize your hands** with Bare Hands, Tactical Glove, or Fingerless Glove.
 - **Adjust your controls** in English, Portuguese, or Spanish.
 
-### Download and install
+### Install and start Stride XR
 
-This public beta is designed for **Meta Quest 3** on **Windows x64** using **Virtual Desktop (VDXR)**.
-
-1. Open **Releases** and select the newest beta.
-2. Download the **Windows x64 ZIP** and extract the entire archive.
-3. Close Microsoft Flight Simulator 2024 and run **StrideXR-Setup.exe**.
-4. Open **StrideXR-Settings.exe** to customize your gestures and aiming.
+1. Open **Releases** on GitHub and download **StrideXR-v0.1.1-beta-win-x64.zip**.
+2. Extract the entire ZIP to a folder you plan to keep. Keep all the extracted files together.
+3. Close **Microsoft Flight Simulator 2024** if it’s open.
+4. Run **StrideXR-Setup.exe** from the extracted folder and click **Install**.
+5. On your PC, select **VDXR** as the OpenXR runtime in **Virtual Desktop Streamer**.
+6. On your Quest 3, open **Virtual Desktop → Input**. Enable **Hand tracking** and **Forward tracking data to PC**. Enable **Emulate Index controllers** to use the simulator’s controller ray for aiming.
+7. Connect your Quest 3 to your PC through Virtual Desktop, open **Microsoft Flight Simulator 2024**, load into a cockpit, and enter VR.
+8. Open **StrideXR-Settings.exe**. In **Settings**, check that it says **Running**. If it says **Not running**, click **Run**.
+9. Point at a cockpit button and pinch your thumb and index finger together to test a click. Then adjust the hand model, aim, and gesture sensitivity to your liking.
 
 ### PDF guide
 
