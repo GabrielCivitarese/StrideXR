@@ -175,8 +175,6 @@ Every bit of support helps the project grow!
 
 Stride XR is an independent project created to make virtual cockpit interactions more natural, accessible, and immersive.
 
-The project was developed with AI assistance.
-
 Stride XR is completely free to download and use. The source code is currently private.
 
 Stride XR is not affiliated with or endorsed by Microsoft, Asobo Studio, Meta, or Virtual Desktop.
