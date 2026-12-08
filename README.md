@@ -21,15 +21,23 @@ Stride XR is completely FREE to download and use.
 
 The Windows x64 installer and the official PDF user guide are available under **Assets** in the latest beta release.
 
-## Video Demonstration
+## Video Demonstration & Tutorial
 
 See Stride XR in action! Experience natural cockpit interactions using hand tracking in Microsoft Flight Simulator 2024.
 
-Watch the official demonstration on YouTube or Instagram.
+A short demonstration is already available on YouTube and Instagram.
+
+**A full step-by-step video tutorial is currently in production!**
+
+The upcoming tutorial will cover installation, Virtual Desktop configuration, hand gestures, and customization settings.
+
+In the meantime, you can follow the official PDF user guide available in the Releases section.
 
 [![YouTube](https://img.shields.io/badge/YouTube-Stride%20XR-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCAqIQgKJCYWNQzCM0_Eog-Q)
 
 [![Instagram](https://img.shields.io/badge/Instagram-stridexr__official-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/stridexr_official/)
+
+Subscribe to the official YouTube channel to stay updated and be notified when the full tutorial is released!
 
 ## Features
 
