@@ -181,6 +181,17 @@ Stride XR is completely free to download and use. The source code is currently p
 
 Stride XR is not affiliated with or endorsed by Microsoft, Asobo Studio, Meta, or Virtual Desktop.
 
+## Copyright & License
+
+Copyright © 2026 Gabriel Civitarese — Stride XR.
+All rights reserved.
+
+Stride XR is free to download and use, but it is proprietary software and is not open source.
+
+Unauthorized modification, redistribution, resale, or commercial distribution of Stride XR is prohibited without prior written permission from the developer, except where permitted by applicable law.
+
+Please share the official GitHub repository instead of reuploading the software to other platforms.
+
 ---
 
 **Stride XR — Your hands. Your cockpit.**
