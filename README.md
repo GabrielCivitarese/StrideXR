@@ -55,6 +55,22 @@ Stride XR is completely free and currently in public beta.
 
 Other headsets and OpenXR runtimes have not been officially tested.
 
+## Highly Recommended Add-on
+
+For the best VR hand-tracking experience, it is highly
+recommended to install the following free add-on:
+
+**[Transparent VR Controllers](https://flightsim.to/addon/107796/transparent-vr-controllers)**
+
+This add-on helps keep your virtual cockpit experience
+clean and immersive by making the default VR controllers
+transparent while using Stride XR.
+
+Although it is not required, it is highly recommended
+for a more natural hand-tracking experience.
+
+This is a third-party add-on and must be downloaded separately.
+
 ## Installation
 
 1. Open the [Releases page](https://github.com/GabrielCivitarese/StrideXR/releases/latest).
