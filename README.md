@@ -15,9 +15,21 @@ Interact with your virtual cockpit using natural hand gestures, without relying 
 
 ## Download
 
-**[Download the latest version of Stride XR](https://github.com/GabrielCivitarese/StrideXR/releases/latest)**
+[![Download](https://img.shields.io/badge/Download-Stride%20XR-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GabrielCivitarese/StrideXR/releases)
 
-Stride XR is completely free and currently in public beta.
+Stride XR is completely FREE to download and use.
+
+The Windows x64 installer and the official PDF user guide are available under **Assets** in the latest beta release.
+
+## Video Demonstration
+
+See Stride XR in action! Experience natural cockpit interactions using hand tracking in Microsoft Flight Simulator 2024.
+
+Watch the official demonstration on YouTube or Instagram.
+
+[![YouTube](https://img.shields.io/badge/YouTube-Stride%20XR-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCAqIQgKJCYWNQzCM0_Eog-Q)
+
+[![Instagram](https://img.shields.io/badge/Instagram-stridexr__official-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/stridexr_official/)
 
 ## Features
 
@@ -55,87 +67,50 @@ Stride XR is completely free and currently in public beta.
 
 Other headsets and OpenXR runtimes have not been officially tested.
 
-## Highly Recommended Add-on
+## Installation & User Guide
 
-For the best VR hand-tracking experience, it is highly
-recommended to install the following free add-on:
+The official Stride XR PDF user guide is now available!
 
-**[Transparent VR Controllers](https://flightsim.to/addon/107796/transparent-vr-controllers)**
+The guide includes detailed step-by-step instructions, screenshots, and illustrations to help you install, configure, and use Stride XR.
 
-This add-on helps keep your virtual cockpit experience
-clean and immersive by making the default VR controllers
-transparent while using Stride XR.
+### What's included in the guide?
 
-Although it is not required, it is highly recommended
-for a more natural hand-tracking experience.
-
-This is a third-party add-on and must be downloaded separately.
-
-## Installation
-
-1. Open the [Releases page](https://github.com/GabrielCivitarese/StrideXR/releases/latest).
-2. Download the latest Windows x64 ZIP file.
-3. Extract the entire ZIP to a folder you plan to keep.
-4. Keep all the extracted files together.
-5. Close Microsoft Flight Simulator 2024 if it is running.
-6. Run `StrideXR-Setup.exe`.
-7. Click **Install**.
-
-## Virtual Desktop Configuration
-
-### On your PC
-
-1. Open Virtual Desktop Streamer.
-2. Select **VDXR** as the OpenXR runtime.
-
-
-### On your Meta Quest 3
-
-1. Open Virtual Desktop.
-2. Navigate to **Input**.
-3. Enable the following options:
-
-   - **Hand tracking**
-   - **Forward tracking data to PC**
-
-## Getting Started
-
-1. Connect your Meta Quest 3 to your PC through Virtual Desktop.
-2. Launch Microsoft Flight Simulator 2024.
-3. Load into an aircraft cockpit.
-4. Enter VR mode.
-5. Open `StrideXR-Settings.exe`.
-6. Check that the application status displays **Running**.
-7. If it displays **Not running**, click **Run**.
-8. Point at a cockpit control and pinch your thumb and index finger together to test a click.
-9. Adjust your hand model, aiming preferences, and gesture sensitivity as needed.
-
-## User Guide
-
-A detailed, step-by-step PDF user guide is currently being prepared.
-
-The guide will cover:
-
-- Installation
-- Virtual Desktop configuration
+- Installation instructions
 - Meta Quest 3 setup
-- Hand gestures
+- Virtual Desktop configuration
+- Hand-tracking gestures
+- Precision aiming
 - Knob rotation
 - Push and pull interactions
 - Customization and settings
-- Troubleshooting
 
-## Video Demonstration
+[![User Guide](https://img.shields.io/badge/User%20Guide-Download%20PDF-blue?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/GabrielCivitarese/StrideXR/releases)
 
-A video demonstration and installation tutorial are currently in preparation.
+The file `StrideXR-User-Guide.pdf` is available under **Assets** in the latest beta release, alongside the Windows x64 ZIP file.
 
-## Beta Status
+> [!IMPORTANT]
+> Please read the official PDF user guide before installing and using Stride XR.
 
-Stride XR is currently in public beta.
+## Highly Recommended Add-on
+
+For the best VR hand-tracking experience, it is highly recommended to install the following free add-on:
+
+**[Transparent VR Controllers](https://flightsim.to/addon/107796/transparent-vr-controllers)**
+
+This add-on helps keep your virtual cockpit experience clean and immersive by making the default VR controllers transparent while using Stride XR.
+
+Although it is not required, it is highly recommended for a more natural hand-tracking experience.
+
+This is a third-party add-on and must be downloaded separately.
+
+## Public Beta
+
+> [!NOTE]
+> Stride XR is currently in public beta.
 
 Some bugs, unexpected behavior, or compatibility issues may occur. Compatibility may vary depending on the aircraft and cockpit controls being used.
 
-Community feedback is welcome and will help improve future versions.
+Community feedback is highly appreciated and will help improve future versions of Stride XR.
 
 ## Report a Bug
 
@@ -160,18 +135,48 @@ Have an idea for a new feature or improvement?
 
 Feel free to share your suggestions through [GitHub Issues](https://github.com/GabrielCivitarese/StrideXR/issues).
 
+Your feedback helps shape the future of Stride XR!
+
+## Follow Stride XR
+
+Stay updated with the latest demonstrations, tutorials, development updates, and new releases.
+
+| Platform | Official Profile |
+|---|---|
+| YouTube | [Stride XR](https://www.youtube.com/channel/UCAqIQgKJCYWNQzCM0_Eog-Q) |
+| Instagram | [@stridexr_official](https://www.instagram.com/stridexr_official/) |
+| GitHub | [Stride XR](https://github.com/GabrielCivitarese/StrideXR) |
+
+[![YouTube](https://img.shields.io/badge/Subscribe-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCAqIQgKJCYWNQzCM0_Eog-Q)
+
+[![Instagram](https://img.shields.io/badge/Follow-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/stridexr_official/)
+
+## Support the Project
+
+Enjoying Stride XR? You can support the project for free:
+
+- Star this repository on GitHub.
+- Share Stride XR with other VR flight simulation enthusiasts.
+- Subscribe to the official YouTube channel.
+- Follow Stride XR on Instagram.
+- Report bugs and share your feedback.
+
+Every bit of support helps the project grow!
+
 ## About the Project
 
 Stride XR is an independent project created to make virtual cockpit interactions more natural, accessible, and immersive.
 
 The project was developed with AI assistance.
 
-Stride XR is free to download and use. The source code is currently private.
+Stride XR is completely free to download and use. The source code is currently private.
 
 Stride XR is not affiliated with or endorsed by Microsoft, Asobo Studio, Meta, or Virtual Desktop.
 
 ---
 
-**Stride XR**
+**Stride XR — Your hands. Your cockpit.**
 
-*Your hands. Your cockpit.*
+**100% FREE. Built for immersion.**
+
+Happy flying!
