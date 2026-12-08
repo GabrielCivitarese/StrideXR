@@ -88,17 +88,15 @@ This is a third-party add-on and must be downloaded separately.
 1. Open Virtual Desktop Streamer.
 2. Select **VDXR** as the OpenXR runtime.
 
+
 ### On your Meta Quest 3
 
 1. Open Virtual Desktop.
 2. Navigate to **Input**.
 3. Enable the following options:
 
-   - Hand tracking
-   - Forward tracking data to PC
-   - Emulate Index controllers
-
-The **Emulate Index controllers** option allows you to use the simulator's controller ray for aiming.
+   - **Hand tracking**
+   - **Forward tracking data to PC**
 
 ## Getting Started
 
