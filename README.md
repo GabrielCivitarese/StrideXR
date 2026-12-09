@@ -9,17 +9,25 @@ Interact with your virtual cockpit using natural hand gestures, without relying 
 
 ![Free](https://img.shields.io/badge/Price-Free-brightgreen)
 ![Status](https://img.shields.io/badge/Status-Public%20Beta-orange)
+![Version](https://img.shields.io/badge/Version-v0.1.3--beta-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20x64-blue)
 ![Headset](https://img.shields.io/badge/Headset-Meta%20Quest%203-blue)
 ![Runtime](https://img.shields.io/badge/OpenXR-VDXR-purple)
 
 ## Download
 
-[![Download](https://img.shields.io/badge/Download-Stride%20XR-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GabrielCivitarese/StrideXR/releases)
+### Current Release: v0.1.3 Beta
+
+[![Download](https://img.shields.io/badge/Download-Stride%20XR%20v0.1.3-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GabrielCivitarese/StrideXR/releases/tag/v0.1.3-beta)
 
 Stride XR is completely FREE to download and use.
 
-The Windows x64 installer and the official PDF user guide are available under **Assets** in the latest beta release.
+The Windows x64 installer and the official PDF user guide are available under **Assets** in the current beta release.
+
+> [!IMPORTANT]
+> We recommend downloading Stride XR from the v0.1.3-beta release and following the official PDF user guide before installation.
+
+[View all releases](https://github.com/GabrielCivitarese/StrideXR/releases)
 
 ## Video Demonstration & Tutorial
 
@@ -31,7 +39,7 @@ A short demonstration is already available on YouTube and Instagram.
 
 The upcoming tutorial will cover installation, Virtual Desktop configuration, hand gestures, and customization settings.
 
-In the meantime, you can follow the official PDF user guide available in the Releases section.
+In the meantime, you can follow the official PDF user guide.
 
 [![YouTube](https://img.shields.io/badge/YouTube-Stride%20XR-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCAqIQgKJCYWNQzCM0_Eog-Q)
 
@@ -92,9 +100,11 @@ The guide includes detailed step-by-step instructions, screenshots, and illustra
 - Push and pull interactions
 - Customization and settings
 
-[![User Guide](https://img.shields.io/badge/User%20Guide-Download%20PDF-blue?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/GabrielCivitarese/StrideXR/releases)
+[![User Guide](https://img.shields.io/badge/User%20Guide-Download%20PDF-blue?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/GabrielCivitarese/StrideXR/releases/download/v0.1.3-beta/StrideXR-User-Guide.pdf)
 
-The file `StrideXR-User-Guide.pdf` is available under **Assets** in the latest beta release, alongside the Windows x64 ZIP file.
+The button above downloads the official PDF user guide directly.
+
+The file `StrideXR-User-Guide.pdf` is also available under **Assets** in the v0.1.3-beta release, alongside the Windows x64 ZIP file.
 
 > [!IMPORTANT]
 > Please read the official PDF user guide before installing and using Stride XR.
@@ -181,7 +191,7 @@ Stride XR is not affiliated with or endorsed by Microsoft, Asobo Studio, Meta, o
 
 ## Copyright & License
 
-Copyright © 2026 Gabriel Civitarese — Stride XR.
+Copyright © 2026 Gabriel Civitarese — Stride XR.  
 All rights reserved.
 
 Stride XR is free to download and use, but it is proprietary software and is not open source.
